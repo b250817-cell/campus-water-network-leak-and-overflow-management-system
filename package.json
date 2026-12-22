@@ -1,0 +1,17 @@
+{
+  "name": "campus-water-fault-engine",
+  "version": "1.0.0",
+  "description": "Fault detection, blast radius and valve recommendation for a campus water network",
+  "main": "fault_detection.js",
+  "private": true,
+  "scripts": {
+    "test": "node --test test_cases.js"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
